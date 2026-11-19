@@ -123,7 +123,7 @@ checks have passed; this repository does not claim a published registry listing.
 
 The npm package is `@autumn-dev/autumnintercom`, and the terminal command is `autumnintercom`.
 The Go module is `github.com/adiisinghh/autumnintercom`, and the MCP key is `autumn_intercom`.
-The repository moved from `Adi103-ETAI/autumnintercom`. GitHub redirects old links
+The repository moved from `adiisinghh/autumnintercom`. GitHub redirects old links
 and Git operations; update an existing clone with
 `git remote set-url origin https://github.com/adiisinghh/autumnintercom.git`.
 Earlier Go release tags retain their original module path; use the new import
