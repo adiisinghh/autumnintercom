@@ -9,7 +9,7 @@ require (
 	github.com/go-oauth2/oauth2/v4 v4.6.0
 	github.com/google/jsonschema-go v0.4.3
 	github.com/jackc/pgx/v5 v5.11.0
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/stripe/stripe-go/v87 v87.0.0
 	golang.org/x/sync v0.24.0
 	golang.org/x/sys v0.49.0
